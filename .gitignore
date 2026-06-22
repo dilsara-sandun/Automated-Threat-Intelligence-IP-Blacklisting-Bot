@@ -1,0 +1,5 @@
+myenv/
+__pycache__/
+*.log
+blocklist.txt
+threat_report.json
